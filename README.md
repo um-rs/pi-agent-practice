@@ -1,4 +1,4 @@
-# Pi Agent 课程实践作业仓库（实践课 1–5）
+# Pi Agent 课程实践作业仓库（实践课 1–8）
 
 > **作业报告导航**：
 > - **实践课 1**：本页正文（[Pi Agent 安装与基础使用](#实践课-1pi-agent-安装与基础使用)）
@@ -6,6 +6,9 @@
 > - **实践课 3**：[practice-03/practice-03.md](practice-03/practice-03.md)（Pi Agent 源码获取、依赖安装与本地编译）
 > - **实践课 4**：[practice-04/practice-04.md](practice-04/practice-04.md)（Pi Agent 的模型调用与运行流程）
 > - **实践课 5**：[practice-05/practive-05.md](practice-05/practive-05.md)（Pi Agent 源码泛读与功能定位）
+> - **实践课 6**：[practice-06/practice-06.md](practice-06/practice-06.md)（Pi Agent 已有功能分析与小组需求设计：`/handoff`）
+> - **实践课 7**：[practice-07/practice-07.md](practice-07/practice-07.md)（使用 GitHub Projects 协作开发 Pi Agent 个人报告）
+> - **实践课 8**：[practice-08/practice-08.md](practice-08/practice-08.md)（集成验收与演示小组版 Pi Agent 项目记录）
 
 ---
 
